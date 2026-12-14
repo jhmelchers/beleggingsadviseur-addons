@@ -4,8 +4,8 @@ name: Beleggingsadviseur PostgreSQL
 description: Database voor de beleggingsadviseur (alleen bereikbaar voor add-ons)
 slug: postgres
 url: https://github.com/jhmelchers/beleggingsadviseur-addons
-version: "16.0.9"
-image: ghcr.io/jhmelchers/beleggingsadviseur-postgres
+version: "16.0.141"
+image: ghcr.io/jhmelchers-dev/beleggingsadviseur-postgres
 arch: [aarch64]
 startup: system
 boot: auto

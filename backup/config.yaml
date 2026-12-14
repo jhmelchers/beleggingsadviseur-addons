@@ -4,8 +4,8 @@ name: Beleggingsadviseur back-up
 description: Versleutelde nachtelijke back-up van de database met hersteltest
 slug: backup
 url: https://github.com/jhmelchers/beleggingsadviseur-addons
-version: "0.1.21"
-image: ghcr.io/jhmelchers/beleggingsadviseur-backup
+version: "0.1.141"
+image: ghcr.io/jhmelchers-dev/beleggingsadviseur-backup
 arch: [aarch64]
 startup: application
 boot: auto

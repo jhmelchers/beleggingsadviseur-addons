@@ -4,8 +4,8 @@ name: Beleggingsadviseur update-agent
 description: Gecontroleerde updates van de beleggingsadviseur, met goedkeuring via een melding
 slug: update_agent
 url: https://github.com/jhmelchers/beleggingsadviseur-addons
-version: "0.1.123"
-image: ghcr.io/jhmelchers/beleggingsadviseur-update-agent
+version: "0.1.141"
+image: ghcr.io/jhmelchers-dev/beleggingsadviseur-update-agent
 arch: [aarch64]
 startup: services
 boot: auto
